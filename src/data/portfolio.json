@@ -1,0 +1,303 @@
+{
+    "personal": {
+        "name": "Arya Yadav",
+        "title": "Data Analyst & ML Engineer",
+        "tagline": "Turning raw data into strategic decisions through analytics, machine learning & cloud engineering",
+        "description": "B.Tech Computer Science student at Bennett University with hands-on experience at Ernst & Young and Celebal Technologies. I specialize in building data-driven solutions — from customer analytics and fraud detection to NLP pipelines — that deliver measurable business impact. Published researcher in Springer Nature and ICICV-2025.",
+        "email": "aryayadav446@gmail.com",
+        "phone": "+91 7428924495",
+        "linkedin": "https://www.linkedin.com/in/arya--yadav/",
+        "github": "https://github.com/ARYA-5012",
+        "resume": "https://drive.google.com/file/d/1mQi5ITSeK0qEnRAaDdq8TGvnd-VW9pjE/view?usp=sharing",
+        "education": {
+            "degree": "B.Tech in Computer Science Engineering",
+            "institution": "Bennett University",
+            "location": "Greater Noida, UP, India",
+            "duration": "2022 – 2026",
+            "cgpa": "7.5/10"
+        }
+    },
+    "categories": [
+        {
+            "id": "trending",
+            "title": "Trending Now",
+            "subtitle": "Professional Experience",
+            "items": [
+                {
+                    "id": "celebal",
+                    "type": "internship",
+                    "title": "Data Engineering Intern",
+                    "company": "Celebal Technologies",
+                    "location": "Remote, India",
+                    "duration": "June 2025 – July 2025",
+                    "image": "/images/projects/celebal-internship.webp",
+                    "techStack": [
+                        "Azure Data Factory",
+                        "Databricks",
+                        "PySpark",
+                        "Delta Lake",
+                        "SQL",
+                        "Python"
+                    ],
+                    "description": "Collaborated with a 5-person engineering team to architect end-to-end ETL pipelines in Azure Data Factory, successfully processing 2TB+ of data across multi-cloud environments.",
+                    "highlights": [
+                        "Architected end-to-end ETL pipelines in Azure Data Factory, processing 2TB+ of data across multi-cloud environments with a 5-person engineering team",
+                        "Partnered with business stakeholders to orchestrate 15+ automated reports, eliminating manual data entry and saving 10+ hours of weekly operational time",
+                        "Optimized PySpark workflows on Databricks with partitioning strategies, reducing model training time by 60% and accelerating insights delivery"
+                    ],
+                    "github": null,
+                    "demo": null
+                },
+                {
+                    "id": "ey",
+                    "type": "internship",
+                    "title": "Data Analyst Intern",
+                    "company": "Ernst & Young",
+                    "location": "Delhi Aerocity, India",
+                    "duration": "June 2024 – July 2024",
+                    "image": "/images/projects/ey-internship.webp",
+                    "techStack": [
+                        "SAP Analytics Cloud",
+                        "Python",
+                        "SQL",
+                        "Data Analysis",
+                        "Dashboards"
+                    ],
+                    "description": "Analyzed complex sales and operational datasets to uncover trends, presenting data-driven findings to C-suite executives that influenced strategic planning for Q3.",
+                    "highlights": [
+                        "Analyzed complex sales and operational datasets, presenting data-driven findings to C-suite executives that influenced Q3 strategic planning",
+                        "Built and deployed interactive dashboards in SAP Analytics Cloud, enabling real-time KPI tracking and improving executive decision-making speed by 30%",
+                        "Collaborated cross-functionally with finance and marketing teams to design automated reporting workflows, reducing manual data prep by 70% with 100% data governance compliance"
+                    ],
+                    "github": null,
+                    "demo": null
+                },
+                {
+                    "id": "gpcssi",
+                    "type": "internship",
+                    "title": "Cyber Security Intern",
+                    "company": "Gurugram Police GPCSSI",
+                    "location": "Gurugram, India",
+                    "duration": "January 2025",
+                    "image": "/images/projects/gpcssi-internship.webp",
+                    "techStack": [
+                        "PyTorch",
+                        "CLIP",
+                        "XceptionNet",
+                        "AASIST",
+                        "OpenCV",
+                        "Librosa",
+                        "Gradio"
+                    ],
+                    "description": "Architected a multimodal Deepfake Detection Framework under Dr. Rakshit Tandon, integrating state-of-the-art models for image, video, and audio analysis.",
+                    "highlights": [
+                        "Architected a multimodal Deepfake Detection Framework (image, video, audio) under Dr. Rakshit Tandon — integrating CLIP, XceptionNet & AASIST",
+                        "Ingested & preprocessed Celeb-DF v2, FaceForensics++, DFDC, WildDeepfake, ASVspoof, WaveFake via MTCNN, OpenCV & Librosa",
+                        "Fine-tuned CLIP (prompt-tuning) & ViT, ResNet18 on images; XceptionNet + temporal aggregation on video; AASIST on 16 kHz spectrograms",
+                        "Deployed a Gradio interface for real-time/batch inference; benchmarked accuracy, F1, ROC-AUC, EER"
+                    ],
+                    "github": null,
+                    "demo": null
+                }
+            ]
+        },
+        {
+            "id": "critically-acclaimed",
+            "title": "Critically Acclaimed",
+            "subtitle": "Featured Projects with Business Impact",
+            "items": [
+                {
+                    "id": "customer-segmentation",
+                    "type": "project",
+                    "title": "Customer Segmentation & Retention Initiative",
+                    "company": null,
+                    "duration": null,
+                    "image": "/images/projects/customer-segmentation.webp",
+                    "techStack": [
+                        "Python",
+                        "Scikit-learn",
+                        "Plotly",
+                        "Pandas",
+                        "K-Means"
+                    ],
+                    "description": "Led a customer analytics project analyzing 232K+ transactions to identify revenue opportunities. Utilized K-Means clustering to segment users, identifying high-value groups contributing to 40% of revenue.",
+                    "highlights": [
+                        "Analyzed 232K+ transactions to identify revenue opportunities using K-Means clustering",
+                        "Identified high-value customer groups contributing to 40% of total revenue",
+                        "Developed a predictive retention model achieving 87% accuracy",
+                        "Visualized results in a 3D Plotly dashboard, projecting a 23% increase in customer retention"
+                    ],
+                    "github": "https://github.com/ARYA-5012/Predictive-Customer-Segmentation",
+                    "demo": null
+                },
+                {
+                    "id": "fraud-detection",
+                    "type": "project",
+                    "title": "Financial Fraud Detection System",
+                    "company": null,
+                    "duration": null,
+                    "image": "/images/projects/fraud-detection.webp",
+                    "techStack": [
+                        "Python",
+                        "XGBoost",
+                        "LightGBM",
+                        "Docker",
+                        "FastAPI"
+                    ],
+                    "description": "Engineered a robust fraud detection pipeline addressing a $28B industry problem. Combined LightGBM and XGBoost to achieve 94% ROC-AUC, outperforming baseline legacy models by 15%.",
+                    "highlights": [
+                        "Addressed a $28B industry problem with an ensemble ML pipeline",
+                        "Achieved 94% ROC-AUC with LightGBM + XGBoost, outperforming legacy models by 15%",
+                        "Deployed as a production-ready Docker + FastAPI microservice",
+                        "Achieved <20ms inference latency for real-time transaction monitoring"
+                    ],
+                    "github": "https://github.com/ARYA-5012/Financial-Fraud-Detection-Using-Time-Series-Data",
+                    "demo": null
+                },
+                {
+                    "id": "social-media-trends",
+                    "type": "project",
+                    "title": "Social Media Trend Forecasting",
+                    "company": null,
+                    "duration": null,
+                    "image": "/images/projects/sentiment-analysis.webp",
+                    "techStack": [
+                        "Python",
+                        "NLP",
+                        "VADER",
+                        "Prophet",
+                        "ARIMA",
+                        "Plotly"
+                    ],
+                    "description": "Created an automated market intelligence tool processing 50K+ daily posts. Applied NLP and Time Series forecasting to predict sentiment trends 48 hours in advance with 92% accuracy.",
+                    "highlights": [
+                        "Built an automated pipeline processing 50K+ daily social media posts",
+                        "Applied NLP (VADER) and Time Series (Prophet, ARIMA) forecasting",
+                        "Predicted sentiment trends 48 hours in advance with 92% accuracy",
+                        "Designed to aid marketing teams in proactive campaign adjustments, improving ad spend efficiency"
+                    ],
+                    "github": "https://github.com/ARYA-5012/Social-Media-Trend-Analysis-",
+                    "demo": null
+                }
+            ]
+        },
+        {
+            "id": "originals",
+            "title": "Arya Originals",
+            "subtitle": "Research & Publications",
+            "items": [
+                {
+                    "id": "ganga-river",
+                    "type": "project",
+                    "title": "Ganga River Shrinkage Analysis",
+                    "company": "Published in MAiTRI2025, Springer Nature",
+                    "duration": "2025",
+                    "image": "/images/projects/satellite-segmentation.webp",
+                    "techStack": [
+                        "Python",
+                        "DeepLabV3+",
+                        "Google Earth Engine",
+                        "Semantic Segmentation"
+                    ],
+                    "description": "Co-authored peer-reviewed research analyzing 10+ years of environmental data. Engineered a semantic segmentation pipeline (DeepLabV3+) achieving 78.9% IoU to support policy-making decisions.",
+                    "highlights": [
+                        "Published in Springer Nature (MAiTRI2025) — peer-reviewed conference",
+                        "Analyzed 10+ years of satellite imagery across 3 major Indian cities",
+                        "Engineered DeepLabV3+ segmentation pipeline achieving 78.9% IoU and 88.2% F1-Score",
+                        "Research findings directly support environmental policy-making decisions"
+                    ],
+                    "github": "https://github.com/ARYA-5012/ganga-river-segmentation",
+                    "demo": null
+                },
+                {
+                    "id": "deepfake-detection",
+                    "type": "project",
+                    "title": "DeepFake Detection System",
+                    "company": "Published in ICICV-2025",
+                    "duration": "2025",
+                    "image": "/images/projects/deepfake-detection.webp",
+                    "techStack": [
+                        "PyTorch",
+                        "CNN",
+                        "Attention Mechanisms",
+                        "ResNet",
+                        "EfficientNet"
+                    ],
+                    "description": "Developed a CNN-based digital integrity system with attention mechanisms, achieving 92% accuracy in detecting AI-manipulated media, contributing to the field of digital ethics and security.",
+                    "highlights": [
+                        "Accepted and published at ICICV-2025 conference",
+                        "Built CNN with attention mechanisms achieving 92% classification accuracy",
+                        "Contributes to digital ethics and content verification research",
+                        "Multi-scale feature extraction for detecting AI-generated image manipulations"
+                    ],
+                    "github": "https://github.com/ARYA-5012/TrueSight",
+                    "demo": null
+                }
+            ]
+        },
+        {
+            "id": "top-picks",
+            "title": "Top Picks for You",
+            "subtitle": "Technical Skills",
+            "items": [
+                {
+                    "id": "data-analysis",
+                    "type": "skill",
+                    "title": "Data Analysis & Statistics",
+                    "image": "/images/skills/data-analysis.webp",
+                    "skills": [
+                        "Python (Pandas, NumPy)",
+                        "SQL",
+                        "A/B Testing",
+                        "Hypothesis Testing",
+                        "Time Series (ARIMA)",
+                        "Statistical Modeling"
+                    ]
+                },
+                {
+                    "id": "visualization",
+                    "type": "skill",
+                    "title": "Visualization & BI",
+                    "image": "/images/skills/visualization.webp",
+                    "skills": [
+                        "Power BI",
+                        "Tableau",
+                        "Plotly",
+                        "Seaborn",
+                        "Matplotlib",
+                        "Excel (Advanced)",
+                        "Dashboarding"
+                    ]
+                },
+                {
+                    "id": "ml-engineering",
+                    "type": "skill",
+                    "title": "Machine Learning & Engineering",
+                    "image": "/images/skills/ml-engineering.webp",
+                    "skills": [
+                        "Scikit-learn",
+                        "XGBoost",
+                        "PySpark",
+                        "Azure Data Factory",
+                        "Databricks",
+                        "ETL Pipelines",
+                        "PyTorch"
+                    ]
+                },
+                {
+                    "id": "business-skills",
+                    "type": "skill",
+                    "title": "Business & Soft Skills",
+                    "image": "/images/skills/business.webp",
+                    "skills": [
+                        "Stakeholder Management",
+                        "Cross-functional Collaboration",
+                        "Strategic Planning",
+                        "Data Storytelling",
+                        "Presentation"
+                    ]
+                }
+            ]
+        }
+    ]
+}
