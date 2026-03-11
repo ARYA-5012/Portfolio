@@ -1,24 +1,20 @@
-import Anthropic from '@anthropic-ai/sdk';
+import Groq from 'groq-sdk';
 
 export const config = { runtime: 'edge' };
 
 // ─── Rate Limiting ──────────────────────────────────────────────────────────
-// Simple in-memory store — Edge Functions stay warm per region
 const rateLimitStore = new Map();
-const RATE_LIMIT_MAX = 10;       // requests per window
+const RATE_LIMIT_MAX = 10;
 const RATE_LIMIT_WINDOW = 60000; // 60 seconds
 
 function isRateLimited(ip) {
     const now = Date.now();
     const entry = rateLimitStore.get(ip);
-
     if (!entry || now > entry.resetAt) {
         rateLimitStore.set(ip, { count: 1, resetAt: now + RATE_LIMIT_WINDOW });
         return false;
     }
-
     if (entry.count >= RATE_LIMIT_MAX) return true;
-
     entry.count++;
     return false;
 }
@@ -95,7 +91,7 @@ Tech: FAISS, LangChain, ChromaDB, FastAPI, Python
 GitHub: github.com/ARYA-5012/ResearchOS
 
 5. Ganga River Shrinkage Analysis (Published Research)
-Published in MAiTRI2025, Springer Nature. Co-authored peer-reviewed research analysing 10+ years of satellite environmental data. Engineered a semantic segmentation pipeline (DeepLabV3+) achieving 78.9% IoU and 88.2% F1-Score. Research findings directly support environmental policy-making. Across 3 major Indian cities.
+Published in MAiTRI2025, Springer Nature. Co-authored peer-reviewed research analysing 10+ years of satellite environmental data. Engineered a semantic segmentation pipeline (DeepLabV3+) achieving 78.9% IoU and 88.2% F1-Score. Research findings directly support environmental policy-making across 3 major Indian cities.
 Tech: DeepLabV3+, Google Earth Engine, Python
 GitHub: github.com/ARYA-5012/ganga-river-segmentation
 
@@ -124,7 +120,7 @@ SQL is not a skill. It's a given.
 TARGET ROLES & AVAILABILITY
 
 Target roles: Data Scientist, ML Engineer, AI Engineer
-Target companies: where models ship to production, where a bad model has consequences and a good one creates measurable impact. Not looking for a role where data science produces PowerPoint slides.
+Target companies: where models ship to production, where a bad model has consequences and a good one creates measurable impact.
 Location: Open to India and remote globally
 Availability: Immediately (graduating 2026, Bennett University)
 
@@ -196,27 +192,27 @@ export default async function handler(req) {
         );
     }
 
-    const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+    const client = new Groq({ apiKey: process.env.GROQ_API_KEY });
 
-    // Stream Anthropic response as SSE
     const encoder = new TextEncoder();
 
     const stream = new ReadableStream({
         async start(controller) {
             try {
-                const anthropicStream = await client.messages.stream({
-                    model: 'claude-opus-4-5',
+                const groqStream = await client.chat.completions.create({
+                    model: 'llama-3.3-70b-versatile',
                     max_tokens: 1024,
-                    system: SYSTEM_PROMPT,
-                    messages: messages.slice(-12), // keep last 12 messages for context
+                    stream: true,
+                    messages: [
+                        { role: 'system', content: SYSTEM_PROMPT },
+                        ...messages.slice(-12),
+                    ],
                 });
 
-                for await (const chunk of anthropicStream) {
-                    if (
-                        chunk.type === 'content_block_delta' &&
-                        chunk.delta.type === 'text_delta'
-                    ) {
-                        const data = JSON.stringify({ text: chunk.delta.text });
+                for await (const chunk of groqStream) {
+                    const text = chunk.choices[0]?.delta?.content;
+                    if (text) {
+                        const data = JSON.stringify({ text });
                         controller.enqueue(encoder.encode(`data: ${data}\n\n`));
                     }
                 }
