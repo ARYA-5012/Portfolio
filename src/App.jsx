@@ -6,6 +6,7 @@ import ProjectModal from './components/ProjectModal';
 import Footer from './components/Footer';
 import YourNextWatch from './components/YourNextWatch';
 import Top10Projects from './components/Top10Projects';
+import JarvisWidget from './components/JarvisWidget';
 import portfolioData from './data/portfolio.json';
 
 function App() {
@@ -47,6 +48,9 @@ function App() {
       </main>
 
       <Footer personal={portfolioData.personal} />
+
+      {/* JARVIS AI Chat Widget */}
+      <JarvisWidget />
 
       {/* Project Modal */}
       <ProjectModal
