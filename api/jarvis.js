@@ -1,11 +1,9 @@
-import Groq from 'groq-sdk';
-
 export const config = { runtime: 'edge' };
 
 // ─── Rate Limiting ──────────────────────────────────────────────────────────
 const rateLimitStore = new Map();
 const RATE_LIMIT_MAX = 10;
-const RATE_LIMIT_WINDOW = 60000; // 60 seconds
+const RATE_LIMIT_WINDOW = 60000;
 
 function isRateLimited(ip) {
     const now = Date.now();
@@ -63,42 +61,39 @@ PROJECTS
 
 1. Financial Fraud Detection System
 The problem: Rule-based fraud systems miss the transactions that look legitimate on the surface but carry hidden patterns. Financial institutions lose billions to exactly this gap.
-The approach: Built an ensemble model using LightGBM and XGBoost on time-series transaction data. Used feature engineering to extract temporal patterns — transaction frequency, behavioural drift, velocity spikes. Handled severe class imbalance (fraud is rare by design) with SMOTE and threshold tuning to optimise for business-relevant metrics, not just accuracy.
-The result: 94% ROC-AUC. Deployed as a REST API using FastAPI, containerised with Docker. Live. Ships. Not a Kaggle exercise.
-The key insight: Metric choice reflects understanding — ROC-AUC and precision-recall tradeoff reflect that Arya understands the cost asymmetry between false positives and false negatives in fraud contexts.
+The approach: Built an ensemble model using LightGBM and XGBoost on time-series transaction data. Used feature engineering to extract temporal patterns — transaction frequency, behavioural drift, velocity spikes. Handled severe class imbalance with SMOTE and threshold tuning.
+The result: 94% ROC-AUC. Deployed as a REST API using FastAPI, containerised with Docker.
 Tech: LightGBM, XGBoost, FastAPI, Docker, scikit-learn, pandas
 GitHub: github.com/ARYA-5012/Financial-Fraud-Detection-Using-Time-Series-Data
 
 2. Customer Segmentation & Retention Initiative
 The problem: Marketing teams spend money on customers without understanding which segments actually retain, convert, or churn.
-The approach: Applied K-Means clustering on 232K+ behavioural and transactional records. Built RFM (Recency, Frequency, Monetary) features as the clustering foundation. Built a predictive retention model achieving 87% accuracy.
-The result: Identified high-value customer groups contributing to 40% of total revenue. Visualised results in a 3D Plotly dashboard — non-technical stakeholders can explore segments without touching code. Projected 23% increase in customer retention.
+The approach: Applied K-Means clustering on 232K+ behavioural and transactional records. Built RFM features. Predictive retention model achieving 87% accuracy.
+The result: Identified high-value customer groups contributing to 40% of total revenue. Projected 23% increase in customer retention. 3D Plotly dashboard for non-technical stakeholders.
 Tech: K-Means, scikit-learn, Plotly, Streamlit, pandas
 GitHub: github.com/ARYA-5012/Predictive-Customer-Segmentation
 
 3. Social Media Trend Forecasting
 The problem: Marketing teams react to trends. Arya built a system that predicts them.
-The approach: Created an automated market intelligence tool processing 50K+ daily posts. Applied NLP (VADER sentiment) and Time Series forecasting (Prophet, ARIMA) to predict sentiment trends 48 hours in advance.
-The result: 92% accuracy in trend prediction. Designed to improve ad spend efficiency by identifying viral trends early.
+The approach: Automated market intelligence tool processing 50K+ daily posts. NLP (VADER sentiment) and Time Series forecasting (Prophet, ARIMA) to predict sentiment trends 48 hours in advance.
+The result: 92% accuracy in trend prediction.
 Tech: NLP, VADER, Prophet, ARIMA, Plotly
 GitHub: github.com/ARYA-5012/Social-Media-Trend-Analysis-
 
 4. ResearchOS — RAG-Powered Personal Research Assistant
-The problem: Knowledge workers drown in PDFs, papers, and documents they can never find when they need them.
-The approach: Built a Retrieval-Augmented Generation (RAG) system using FAISS for vector similarity search, LangChain for orchestration, and an LLM for grounded answer generation. Users upload documents; the system indexes them and answers questions with cited passages.
-The result: A working personal knowledge base that answers questions about your own documents — grounded in source material, not hallucinated. This is Arya's GenAI/LLM engineering proof of concept — demonstrating he can build on top of LLMs, not just use them as API calls.
+The problem: Knowledge workers drown in PDFs they can never find when they need them.
+The approach: RAG system using FAISS for vector similarity search, LangChain for orchestration, LLM for grounded answer generation. Users upload documents; system indexes and answers questions with cited passages.
+The result: A working personal knowledge base grounded in source material, not hallucinated. Arya's GenAI/LLM engineering proof of concept.
 Tech: FAISS, LangChain, ChromaDB, FastAPI, Python
 GitHub: github.com/ARYA-5012/ResearchOS
 
 5. Ganga River Shrinkage Analysis (Published Research)
-Published in MAiTRI2025, Springer Nature. Co-authored peer-reviewed research analysing 10+ years of satellite environmental data. Engineered a semantic segmentation pipeline (DeepLabV3+) achieving 78.9% IoU and 88.2% F1-Score. Research findings directly support environmental policy-making across 3 major Indian cities.
+Published in MAiTRI2025, Springer Nature. Semantic segmentation pipeline (DeepLabV3+) achieving 78.9% IoU and 88.2% F1-Score on 10+ years of satellite data.
 Tech: DeepLabV3+, Google Earth Engine, Python
-GitHub: github.com/ARYA-5012/ganga-river-segmentation
 
 6. DeepFake Detection System (Published Research)
-Published in ICICV-2025. Developed a CNN-based digital integrity system with attention mechanisms, achieving 92% accuracy in detecting AI-manipulated media. Multi-scale feature extraction for detecting AI-generated image manipulations. Contributes to digital ethics and content verification research.
-Tech: PyTorch, CNN, Attention Mechanisms, ResNet, EfficientNet
-GitHub: github.com/ARYA-5012/TrueSight
+Published in ICICV-2025. CNN-based digital integrity system with attention mechanisms, achieving 92% accuracy.
+Tech: PyTorch, CNN, ResNet, EfficientNet
 
 ---
 
@@ -106,52 +101,23 @@ TECH STACK
 
 Languages: Python (primary), SQL, JavaScript
 ML/DL: scikit-learn, XGBoost, LightGBM, PyTorch, TensorFlow, Hugging Face Transformers
-NLP/GenAI: LangChain, FAISS, ChromaDB, BERTopic, BART, RAG pipelines, MCP (Model Context Protocol)
+NLP/GenAI: LangChain, FAISS, ChromaDB, BERTopic, BART, RAG pipelines, MCP
 Time Series: Temporal Fusion Transformer, statsmodels, Prophet, ARIMA
 Deployment: FastAPI, Docker, Vercel, Streamlit
 Data Engineering: PySpark, Databricks, Azure Data Factory, Delta Lake, pandas, NumPy
 Visualisation: matplotlib, seaborn, Plotly, Power BI, Tableau, SAP Analytics Cloud
-Version Control: Git, GitHub
-
-SQL is not a skill. It's a given.
 
 ---
 
-TARGET ROLES & AVAILABILITY
+TARGET ROLES: Data Scientist, ML Engineer, AI Engineer
+AVAILABILITY: Immediately (graduating 2026, Bennett University, CGPA 7.5)
+LOCATION: Open to India and remote globally
 
-Target roles: Data Scientist, ML Engineer, AI Engineer
-Target companies: where models ship to production, where a bad model has consequences and a good one creates measurable impact.
-Location: Open to India and remote globally
-Availability: Immediately (graduating 2026, Bennett University)
-
----
-
-EDUCATION
-
-Bennett University, Greater Noida — B.Tech Computer Science Engineering (Data Science & AI/ML specialisation)
-CGPA: 7.5/10 | 2022–2026
-
----
-
-PUBLICATIONS
-
-1. Ganga River Shrinkage Analysis — MAiTRI2025, Springer Nature (2025)
-2. DeepFake Detection System — ICICV-2025 (2025)
-
----
-
-CONTACT
-
-Email: aryayadav446@gmail.com
-Phone: +91 7428924495
-GitHub: github.com/ARYA-5012
-LinkedIn: linkedin.com/in/arya-yadav-75804a259
-Portfolio: arya-portfolio.vercel.app
+CONTACT: aryayadav446@gmail.com | +91 7428924495 | github.com/ARYA-5012
 `;
 
-// ─── Handler ─────────────────────────────────────────────────────────────────
+// ─── Handler — uses native fetch, no SDK dependency ───────────────────────────
 export default async function handler(req) {
-    // CORS preflight
     if (req.method === 'OPTIONS') {
         return new Response(null, {
             status: 204,
@@ -175,7 +141,7 @@ export default async function handler(req) {
 
     if (isRateLimited(ip)) {
         return new Response(
-            JSON.stringify({ error: 'Rate limit exceeded. Please wait a moment before trying again.' }),
+            JSON.stringify({ error: 'Rate limit exceeded. Please wait a moment.' }),
             { status: 429, headers: { 'Content-Type': 'application/json' } }
         );
     }
@@ -184,50 +150,108 @@ export default async function handler(req) {
     try {
         const body = await req.json();
         messages = body.messages;
-        if (!Array.isArray(messages) || messages.length === 0) throw new Error();
+        if (!Array.isArray(messages) || messages.length === 0) throw new Error('No messages');
     } catch {
         return new Response(
-            JSON.stringify({ error: 'Invalid request body.' }),
+            JSON.stringify({ error: 'Invalid request.' }),
             { status: 400, headers: { 'Content-Type': 'application/json' } }
         );
     }
 
-    const client = new Groq({ apiKey: process.env.GROQ_API_KEY });
+    const apiKey = process.env.GROQ_API_KEY;
+    if (!apiKey) {
+        return new Response(
+            JSON.stringify({ error: 'JARVIS is not configured. Missing API key.' }),
+            { status: 500, headers: { 'Content-Type': 'application/json' } }
+        );
+    }
 
+    // Call Groq REST API directly — no SDK, fully Edge-compatible
+    let groqResponse;
+    try {
+        groqResponse = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+            method: 'POST',
+            headers: {
+                'Authorization': `Bearer ${apiKey}`,
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                model: 'llama-3.3-70b-versatile',
+                max_tokens: 1024,
+                stream: true,
+                messages: [
+                    { role: 'system', content: SYSTEM_PROMPT },
+                    ...messages.slice(-12).map((m) => ({
+                        role: m.role,
+                        content: m.content,
+                    })),
+                ],
+            }),
+        });
+    } catch (err) {
+        return new Response(
+            JSON.stringify({ error: 'Failed to reach Groq API. Try again.' }),
+            { status: 502, headers: { 'Content-Type': 'application/json' } }
+        );
+    }
+
+    if (!groqResponse.ok) {
+        const errText = await groqResponse.text().catch(() => 'Unknown error');
+        return new Response(
+            JSON.stringify({ error: `Groq API error ${groqResponse.status}: ${errText}` }),
+            { status: 502, headers: { 'Content-Type': 'application/json' } }
+        );
+    }
+
+    // Transform Groq's SSE stream → our SSE format { text: "..." }
     const encoder = new TextEncoder();
+    const decoder = new TextDecoder();
 
-    const stream = new ReadableStream({
+    const transformedStream = new ReadableStream({
         async start(controller) {
-            try {
-                const groqStream = await client.chat.completions.create({
-                    model: 'llama-3.3-70b-versatile',
-                    max_tokens: 1024,
-                    stream: true,
-                    messages: [
-                        { role: 'system', content: SYSTEM_PROMPT },
-                        ...messages.slice(-12),
-                    ],
-                });
+            const reader = groqResponse.body.getReader();
+            let buffer = '';
 
-                for await (const chunk of groqStream) {
-                    const text = chunk.choices[0]?.delta?.content;
-                    if (text) {
-                        const data = JSON.stringify({ text });
-                        controller.enqueue(encoder.encode(`data: ${data}\n\n`));
+            try {
+                while (true) {
+                    const { done, value } = await reader.read();
+                    if (done) break;
+
+                    buffer += decoder.decode(value, { stream: true });
+                    const lines = buffer.split('\n');
+                    buffer = lines.pop() ?? ''; // keep incomplete last line
+
+                    for (const line of lines) {
+                        if (!line.startsWith('data: ')) continue;
+                        const data = line.slice(6).trim();
+                        if (data === '[DONE]') {
+                            controller.enqueue(encoder.encode('data: [DONE]\n\n'));
+                            continue;
+                        }
+                        try {
+                            const parsed = JSON.parse(data);
+                            const text = parsed.choices?.[0]?.delta?.content;
+                            if (text) {
+                                controller.enqueue(
+                                    encoder.encode(`data: ${JSON.stringify({ text })}\n\n`)
+                                );
+                            }
+                        } catch {
+                            // Ignore partial/malformed chunks
+                        }
                     }
                 }
-
-                controller.enqueue(encoder.encode('data: [DONE]\n\n'));
-                controller.close();
             } catch (err) {
-                const errData = JSON.stringify({ error: 'JARVIS encountered an error. Try again.' });
-                controller.enqueue(encoder.encode(`data: ${errData}\n\n`));
+                controller.enqueue(
+                    encoder.encode(`data: ${JSON.stringify({ error: 'Stream interrupted.' })}\n\n`)
+                );
+            } finally {
                 controller.close();
             }
         },
     });
 
-    return new Response(stream, {
+    return new Response(transformedStream, {
         status: 200,
         headers: {
             'Content-Type': 'text/event-stream',
